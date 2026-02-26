@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #fff5f8;
+    color: #333;
+    scroll-behavior: smooth;
+    height: 100vh;
+}
+
+/* Scroll Progress */
+#progressBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 0%;
+    background: linear-gradient(90deg, #ff4d6d, #ff85a2);
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.1);
+}
+
+/* Section */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+/* Timeline */
+.timeline {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    font-weight: bold;
+    /* font-size: larger; */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    /* font-size: larger; */
+    /* text-decoration: wavy; */
+}
+
+/* Love grid */
+.pink {
+    background: #ffe3ec;
+}
+
+/* Love Counter Styling */
+#loveCounter {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff4d6d;
+    margin: 20px 0;
+    transition: transform 0.4s ease;
+}
+
+/* Button Smooth Glow */
+.section.pink button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 40px;
+    background: #ff4d6d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 rgba(255, 77, 109, 0.6);
+}
+
+.section.pink button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(255, 77, 109, 0.6);
+}
+
+/* Fireworks Canvas */
+#fireworks {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.love-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.love-card:hover {
+    transform: translateY(-10px);
+}
+
+.proposal {
+    position: relative;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.proposal-buttons {
+    margin-top: 30px;
+    position: relative;
+    height: 120px;
+}
+
+.yes-btn,
+.no-btn {
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    position: absolute;
+    transition: all 0.3s ease;
+}
+
+.yes-btn {
+    background: white;
+    color: #ff4d6d;
+    left: 40%;
+}
+
+.yes-btn:hover {
+    transform: scale(1.15);
+}
+
+.no-btn {
+    background: #ff4d6d;
+    color: white;
+    left: 60%;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 200px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.modal {
+    display: flex;
+    /* position: fixed; */
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.modal img {
+    max-width: 80%;
+    border-radius: 15p;
+}
+
+/* Final Letter */
+.final {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+#typewriter {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    min-height: 120px;
+}
+
+/* Fireworks Canvas */
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+/* Modal Background */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease;
+    z-index: 1000;
+}
+
+/* Show Modal */
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Modal Content Box */
+.modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    text-align: center;
+    transform: scale(0.8);
+    transition: transform 0.4s ease;
+}
+
+.modal.active .modal-content {
+    transform: scale(1);
+}
+
+/* Image */
+#modalImg {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(255, 105, 135, 0.4);
+}
+
+/* Caption */
+#modalCaption {
+    margin-top: 20px;
+    color: white;
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-size: 28px;
+    color: white;
+    background: #ff4d6d;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.close-btn:hover {
+    background: #ff1e4d;
+    transform: scale(1.1);
+}
+
+/* Floating Hearts Background */
+.hearts-container {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+    }
+}
+
+/* Celebration Message */
+.celebration-message {
+    margin-top: 30px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.5s ease;
+}
+
+.celebration-message.show {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* iPhone 14 */
+@media only screen and (max-width: 390px) {
+    body {
+        padding: 10px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .timeline {
+        flex-direction: column;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: auto;
+    }
+
+    .proposal-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 390px) {
+    .proposal-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    .proposal-buttons button {
+        flex: 1;
+        padding: 12px 0;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .proposal-buttons {
+        position: relative;
+    }
+
+    .no-btn {
+        position: absolute;
+        transition: all 0.25s ease;
+    }
+}
